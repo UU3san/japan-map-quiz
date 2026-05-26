@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>日本地図パズル</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>🗾 日本地図パズル</h1>
+      <div id="header-right">
+        <div id="score-display">
+          正解: <span id="correct-count">0</span> / 47
+        </div>
+        <button id="zoom-out-btn" onclick="zoomOut()">全体図</button>
+      </div>
+    </header>
+
+    <div id="game-layout">
+      <div id="map-wrapper">
+        <svg id="japan-map" viewBox="0 0 960 1050" xmlns="http://www.w3.org/2000/svg">
+          <!-- Built by game.js -->
+        </svg>
+      </div>
+
+      <div id="quiz-panel">
+        <!-- Built by game.js -->
+      </div>
+    </div>
+  </div>
+
+  <div id="game-complete" class="hidden">
+    <h2>🎉 クリア！</h2>
+    <p>全47都道府県を制覇しました！</p>
+    <button onclick="resetGame()">もう一度チャレンジ</button>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/paths.js"></script>
+  <script src="js/map-builder.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>
